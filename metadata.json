@@ -1,0 +1,6 @@
+{
+  "name": "Hassan X Chat",
+  "description": "Connect. Chat. Share. Real-time social messaging platform with Google Sign-In, private chats, statuses, groups, channels, communities, and admin moderation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Hassan X Chat</string>
+    <string name="tagline">Connect. Chat. Share.</string>
+    <string name="sign_in_with_google">Continue with Google</string>
+    <string name="tab_chats">Chats</string>
+    <string name="tab_updates">Updates</string>
+    <string name="tab_communities">Communities</string>
+    <string name="tab_channels">Channels</string>
+    <string name="tab_discover">Discover</string>
+    <string name="error_generic">Something went wrong. Please try again.</string>
+</resources>
